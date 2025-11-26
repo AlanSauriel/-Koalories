@@ -8,7 +8,7 @@ Aquí puedes acceder a la versión en vivo de la aplicación y a los documentos 
 
 | Recurso | Enlace |
 | :--- | :--- |
-| 🚀 **Despliegue en Vercel** | [Visitar App (Koalories)](https://koalories.vercel.app/) |
+| 🚀 **Despliegue en Vercel** | [Visitar App (Koalories)](https://koalories-e1k9.vercel.app/) |
 | 📖 **Manual de Usuario** | [Ver Manual (Google Drive)](https://drive.google.com/file/d/1s6TdLW4Q9kHMwTB5aMh83BW2kSCMjjr4/view?usp=sharing) |
 | 📂 **Documentación del Proyecto** | [Ver Documentación (Google Drive)](https://drive.google.com/file/d/1-p2b4nL_rz--lBsTrUul339ZJfRXXFpT/view?usp=sharing) |
 
