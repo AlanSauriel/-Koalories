@@ -1,0 +1,507 @@
+/* ... (el archivo .css que me pasaste, limpiado) ... */
+.page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.header {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.headerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-lg) var(--spacing-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.backButton:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: white;
+  transform: scale(1.05); /* --- AÑADIDO (IDEA 3) --- */
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.titleSection {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.titleSection h1 {
+  margin-bottom: var(--spacing-sm);
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+.tabsContainer {
+  width: 100%;
+}
+
+.tabsList {
+  display: flex;
+  gap: var(--spacing-sm);
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: var(--spacing-xl);
+}
+
+.tabsTrigger {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.tabsTrigger[data-state="active"] {
+  color: var(--brand);
+  border-bottom-color: var(--brand);
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  border: 2px dashed var(--border-color);
+}
+
+.emptyState p {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.buttonPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-xl);
+  background: var(--gradient-brand);
+  color: white;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.buttonPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.statCard {
+  background: var(--bg-card);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  transition: var(--transition);
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  /* --- AÑADIDO (IDEA 3): GLOW --- */
+  box-shadow: 0 0 20px hsla(204, 88%, 52%, 0.15), 
+              var(--shadow-lg);
+  border-color: hsla(204, 88%, 52%, 0.5);
+}
+
+.statIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: hsla(204, 88%, 52%, 0.1);
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.iconSuccess {
+  background: hsla(142, 70%, 45%, 0.1);
+  color: var(--success);
+}
+
+.iconWarning {
+  background: hsla(36, 94%, 55%, 0.1);
+  color: var(--warning);
+}
+
+.statContent {
+  flex: 1;
+}
+
+.statLabel {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.statValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xs);
+  line-height: 1;
+}
+
+.statSubtext {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.chartContainer {
+  background: var(--bg-card);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  margin-bottom: var(--spacing-xl);
+  box-shadow: var(--shadow);
+}
+
+.chartTitle {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-xl);
+}
+
+.calendarViewContainer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--spacing-xl);
+  align-items: flex-start;
+}
+
+.calendarWrapper {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-sm);
+  align-self: flex-start;
+}
+
+.selectedDayDetails {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-lg);
+  min-height: 400px;
+}
+
+.selectedDayDetails h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0;
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: var(--spacing-md);
+}
+
+.emptyDay {
+  color: var(--text-secondary);
+  font-style: italic;
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.selectedDayList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: var(--spacing-sm);
+}
+
+@media (max-width: 992px) {
+  .calendarViewContainer {
+    grid-template-columns: 1fr;
+  }
+  .calendarWrapper {
+    display: flex;
+    justify-content: center;
+  }
+  .selectedDayDetails {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+  .chartContainer {
+    padding: var(--spacing-lg);
+  }
+  .chartTitle {
+    font-size: var(--font-size-lg);
+  }
+  .statValue {
+    font-size: 28px;
+  }
+}
+
+.selectedDayHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0;
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: var(--spacing-md);
+}
+
+.selectedDayHeader > span {
+  flex: 1;
+  min-width: 150px;
+}
+
+.calendarActions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-shrink: 0;
+}
+
+.addDayButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/* --- AÑADIDO (IDEA 3): Transición para el SVG --- */
+.addDayButton svg {
+  transition: transform 0.2s ease-out;
+}
+
+.addDayButton:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: white;
+  transform: scale(1.05); /* --- AÑADIDO (IDEA 3) --- */
+}
+
+/* --- AÑADIDO (IDEA 3): Rotación del SVG --- */
+.addDayButton:hover svg {
+  transform: rotate(90deg);
+}
+
+.catalogDialog {
+  max-width: 800px;
+  max-height: 80vh;
+}
+
+.catalogContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  max-height: 65vh; 
+  overflow-y: auto;
+  padding-right: var(--spacing-sm);
+}
+
+.catalogHeader {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.manualForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  padding-top: var(--spacing-md);
+}
+
+.manualFormGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.input {
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px hsla(204, 88%, 52%, 0.1);
+}
+
+.saveFoodCheckbox {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.saveFoodCheckbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--brand);
+}
+
+.saveFoodCheckbox label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-md);
+}
+
+.foodGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.buttonPrimary,
+.buttonSecondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.buttonPrimary {
+  background: var(--gradient-brand);
+  color: white;
+}
+
+.buttonSecondary {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.buttonPrimary:hover,
+.buttonSecondary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+:global([data-theme="light"]) .buttonPrimary {
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+:global([data-theme="light"]) .buttonPrimary:hover {
+  background: var(--bg-card);
+  border-color: var(--brand);
+}
+:global([data-theme="light"]) .buttonPrimary svg {
+  stroke: var(--text-primary);
+}
+
+.manualDialog[data-state="open"],
+.quantityDialog[data-state="open"] {
+  z-index: 60;
+}
+
+.quantityDialog {
+  max-width: 450px;
+}
+.quantityForm {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+.label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 640px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+  .foodGrid {
+    grid-template-columns: 1fr;
+  }
+  .calendarActions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .addDayButton {
+    flex: 1;
+    max-width: 180px;
+  }
+}

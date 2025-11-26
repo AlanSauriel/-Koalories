@@ -1,0 +1,57 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Quitamos el padding y fondo de tarjeta de aquí.
+    Ahora lo maneja .progressSection en Dashboard.module.css
+  */
+  gap: var(--spacing-lg); 
+}
+
+.ring {
+  width: 200px;
+  height: 200px;
+}
+
+.info {
+  text-align: center;
+  width: 100%;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+  margin-bottom: 0; /* Ajustado */
+}
+
+.consumed {
+  color: var(--brand);
+}
+
+.divider {
+  color: var(--muted);
+}
+
+.goal {
+  color: var(--text-secondary);
+}
+
+/* Las clases .remaining, .over, y .message 
+  fueron eliminadas ya que ese texto ahora 
+  se maneja en Dashboard.tsx
+*/
+
+@media (max-width: 768px) {
+  .ring {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .stats {
+    font-size: var(--font-size-xl);
+  }
+}
